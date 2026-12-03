@@ -1,0 +1,5 @@
+interface:
+  display_name: 'Lead Gen Widget Follow-Up'
+  short_description: 'Leads from the Lead Gen Widget with outreach drafts'
+  icon_small: './assets/icon.svg'
+  icon_large: './assets/icon.png'

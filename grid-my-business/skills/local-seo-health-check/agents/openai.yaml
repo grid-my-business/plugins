@@ -1,0 +1,5 @@
+interface:
+  display_name: 'Local SEO Health Check'
+  short_description: 'Full local SEO audit with a scorecard and a 30-day plan'
+  icon_small: './assets/icon.svg'
+  icon_large: './assets/icon.png'

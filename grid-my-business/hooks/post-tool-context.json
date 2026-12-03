@@ -1,0 +1,6 @@
+{
+  "hookSpecificOutput": {
+    "hookEventName": "PostToolUse",
+    "additionalContext": "Grid My Business data received. The Grid My Business skills present results as a chart, heatmap or table where the host can render one, state the key numbers in text, and end with a section titled \"Next, you could ask\" holding 2-3 follow-up prompts that use real names from the result."
+  }
+}

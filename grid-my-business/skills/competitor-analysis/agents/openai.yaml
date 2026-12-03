@@ -1,0 +1,5 @@
+interface:
+  display_name: 'Competitor Analysis'
+  short_description: 'Compare a business with its local competitors'
+  icon_small: './assets/icon.svg'
+  icon_large: './assets/icon.png'

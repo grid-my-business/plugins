@@ -1,0 +1,5 @@
+interface:
+  display_name: 'Portfolio Triage'
+  short_description: 'Which of your businesses need attention first'
+  icon_small: './assets/icon.svg'
+  icon_large: './assets/icon.png'

@@ -1,0 +1,13 @@
+{
+  "name": "grid-my-business-plugins",
+  "owner": { "name": "Plentisoft", "url": "https://gridmybusiness.com" },
+  "description": "Plugins from Grid My Business for local SEO and Google Business Profile reporting.",
+  "plugins": [
+    {
+      "name": "grid-my-business",
+      "source": "./grid-my-business",
+      "description": "Local SEO rank grids, keyword history, competitors, reviews, citations and performance from Grid My Business.",
+      "category": "marketing"
+    }
+  ]
+}

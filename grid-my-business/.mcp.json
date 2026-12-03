@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "grid-my-business": {
+      "type": "http",
+      "url": "https://mcp.gridmybusiness.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "grid-my-business",
+  "displayName": "Grid My Business",
+  "version": "0.1.0",
+  "description": "Local SEO for Google Business Profiles: rank grids, keyword history, competitors, reviews, citations and performance from Grid My Business.",
+  "author": { "name": "Plentisoft", "url": "https://gridmybusiness.com" },
+  "homepage": "https://gridmybusiness.com",
+  "keywords": ["local seo", "google business profile", "rank tracking", "geo-grid", "reviews", "citations", "competitors"],
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.gridmybusiness.com/mcp",
+  "privacyPolicyUrl": "https://gridmybusiness.com/privacy-policy",
+  "termsOfServiceUrl": "https://gridmybusiness.com/terms-of-services",
+  "supportUrl": "https://gridmybusiness.com/faq"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "grid-my-business-plugins",
+  "owner": { "name": "Plentisoft" },
+  "metadata": { "description": "Grid My Business plugins for Grok Build", "version": "0.1.0" },
+  "plugins": [
+    {
+      "name": "grid-my-business",
+      "source": "grid-my-business",
+      "description": "Local SEO for Google Business Profiles: rank grids, keyword history, competitors, reviews, citations and performance from Grid My Business."
+    }
+  ]
+}

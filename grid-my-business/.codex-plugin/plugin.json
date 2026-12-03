@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "grid-my-business",
+  "version": "0.1.0",
+  "description": "Local SEO for Google Business Profiles: rank grids, keyword history, competitors, reviews, citations and performance from Grid My Business.",
+  "author": { "name": "Plentisoft", "url": "https://gridmybusiness.com" },
+  "homepage": "https://gridmybusiness.com",
+  "license": "MIT",
+  "keywords": ["local seo", "google business profile", "rank tracking", "geo-grid", "reviews", "citations"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Grid My Business",
+        "shortDescription": "Local SEO rankings, reviews and performance for your Google Business Profile",
+        "longDescription": "Connect your Grid My Business account to see where a business ranks on a geo-grid of pins, how it compares with competitors, what reviews say, which citations need fixing and how Google Business Profile performance is trending. Read-only: it never posts, replies or starts scans.",
+        "developerName": "Plentisoft",
+        "category": "Productivity",
+        "capabilities": ["Read"],
+        "websiteURL": "https://gridmybusiness.com",
+        "privacyPolicyURL": "https://gridmybusiness.com/privacy-policy",
+        "supportURL": "https://gridmybusiness.com/faq",
+        "termsOfServiceURL": "https://gridmybusiness.com/terms-of-services",
+        "defaultPrompt": [
+          "Run a local SEO health check on my business and give me a 30-day plan",
+          "Show my rank grid for my top keyword and tell me where I am weak",
+          "Compare my business with my top competitors"
+        ],
+        "brandColor": "#4780E7",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
