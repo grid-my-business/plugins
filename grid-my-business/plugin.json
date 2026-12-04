@@ -11,7 +11,7 @@
     "com.openai": {
       "interface": {
         "displayName": "Grid My Business",
-        "shortDescription": "Local SEO rankings, reviews and performance for your Google Business Profile",
+        "shortDescription": "Local SEO rank grid reports",
         "longDescription": "Connect your Grid My Business account to see where a business ranks on a geo-grid of pins, how it compares with competitors, what reviews say, which citations need fixing and how Google Business Profile performance is trending. Read-only: it never posts, replies or starts scans.",
         "developerName": "Plentisoft",
         "category": "Productivity",
