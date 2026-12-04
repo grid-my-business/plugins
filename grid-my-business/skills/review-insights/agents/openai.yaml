@@ -2,4 +2,4 @@ interface:
   display_name: 'Review Insights'
   short_description: 'Review themes, strengths, pain points and reply drafts'
   icon_small: './assets/icon.svg'
-  icon_large: './assets/icon.png'
+  icon_large: './assets/icon.svg'

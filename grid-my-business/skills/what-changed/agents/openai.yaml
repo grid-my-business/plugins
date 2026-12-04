@@ -2,4 +2,4 @@ interface:
   display_name: 'What Changed'
   short_description: 'What moved since the last audit and what to do next'
   icon_small: './assets/icon.svg'
-  icon_large: './assets/icon.png'
+  icon_large: './assets/icon.svg'

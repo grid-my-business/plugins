@@ -2,4 +2,4 @@ interface:
   display_name: 'Keyword Opportunities'
   short_description: 'Keywords close to the Local 3-Pack and searches you do not track'
   icon_small: './assets/icon.svg'
-  icon_large: './assets/icon.png'
+  icon_large: './assets/icon.svg'

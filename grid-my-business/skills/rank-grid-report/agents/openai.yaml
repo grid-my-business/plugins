@@ -2,4 +2,4 @@ interface:
   display_name: 'Rank Grid Report'
   short_description: 'Keyword ranks on the geo-grid, weak pins and who wins there'
   icon_small: './assets/icon.svg'
-  icon_large: './assets/icon.png'
+  icon_large: './assets/icon.svg'

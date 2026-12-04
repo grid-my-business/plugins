@@ -2,4 +2,4 @@ interface:
   display_name: 'Review Goal Calculator'
   short_description: 'How many reviews you need to reach a rating or catch a competitor'
   icon_small: './assets/icon.svg'
-  icon_large: './assets/icon.png'
+  icon_large: './assets/icon.svg'

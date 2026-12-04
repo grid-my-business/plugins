@@ -2,4 +2,4 @@ interface:
   display_name: 'Performance Report'
   short_description: 'Google Business Profile impressions, actions and search terms'
   icon_small: './assets/icon.svg'
-  icon_large: './assets/icon.png'
+  icon_large: './assets/icon.svg'

@@ -2,4 +2,4 @@ interface:
   display_name: 'Ranking Forecast'
   short_description: 'Where your keywords will likely rank in 30, 60 and 90 days'
   icon_small: './assets/icon.svg'
-  icon_large: './assets/icon.png'
+  icon_large: './assets/icon.svg'

@@ -26,8 +26,8 @@
           "Compare my business with my top competitors"
         ],
         "brandColor": "#4780E7",
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
+        "composerIcon": "./.claude-plugin/icon.png",
+        "logo": "./.claude-plugin/icon.png"
       }
     }
   }

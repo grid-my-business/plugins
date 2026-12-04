@@ -2,4 +2,4 @@ interface:
   display_name: 'Getting Started'
   short_description: 'Connect, pick a business and see what you can ask'
   icon_small: './assets/icon.svg'
-  icon_large: './assets/icon.png'
+  icon_large: './assets/icon.svg'
