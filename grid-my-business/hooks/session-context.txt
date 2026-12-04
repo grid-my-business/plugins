@@ -1,1 +1,0 @@
-Grid My Business tools are read-only. list_workspaces returns the workspaceIds that list_business_profiles needs, and list_business_profiles returns the profileIds that the other tools take. The Grid My Business skills present results as a chart, heatmap or table, state key numbers in text, and end answers with a section titled "Next, you could ask" with 2-3 prompts.

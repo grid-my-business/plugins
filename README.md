@@ -42,7 +42,7 @@ Your assistant opens the Grid My Business sign-in and consent page in a browser.
 
 ## Repository layout
 
-- `grid-my-business/`: the plugin (manifests for each assistant, `skills/`, `assets/`, `hooks/`).
+- `grid-my-business/`: the plugin (manifests for each assistant, `skills/`, `assets/`).
 - `.claude-plugin/`, `.agents/plugins/`, `.cursor-plugin/`: the marketplace files that each assistant reads.
 
 ## Links
