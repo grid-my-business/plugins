@@ -1,13 +1,13 @@
 ---
 name: rank-grid-report
-description: 'Builds a keyword ranking report for a Google Business Profile: average position per keyword, the rank trend over time, and a geo-grid heatmap and map showing the position at every pin around the business, with the weak pins and the top performers who win there. Use when someone asks how they rank for a keyword, where they rank on the map, to show my rank grid, local rank tracker results, which areas I am weak in, why am I not in the Local 3-Pack, who beats me in a part of town, or whether rankings improved this month.'
+description: 'Builds a keyword ranking report for a Google Business Profile: average position per keyword, the rank trend over time, and a geo-grid heatmap showing the position at every pin around the business, with the weak pins and the top performers who win there. Use when someone asks how they rank for a keyword, where they rank on the map, to show my rank grid, local rank tracker results, which areas I am weak in, why am I not in the Local 3-Pack, who beats me in a part of town, or whether rankings improved this month.'
 ---
 
 # Rank grid report
 
 ## Overview
 
-This skill turns the keyword scans of one business into a rank report: a keyword table, a trend line, an N x N grid of pins drawn as a heatmap (and as a real map when the host can show one), and the top performers that win the weak pins. Google Business Profile itself cannot show this. It uses tools of the Grid My Business MCP server.
+This skill turns the keyword scans of one business into a rank report: a keyword table, a trend line, an N x N grid of pins drawn as a heatmap, and the top performers that win the weak pins. Google Business Profile itself cannot show this. It uses tools of the Grid My Business MCP server.
 
 ## Before you start
 
@@ -39,13 +39,13 @@ This skill turns the keyword scans of one business into a rank report: a keyword
 
 Prefer a visual when the host can render one: an interactive artifact, inline widget/canvas, or chart tool if available; otherwise a Mermaid/markdown table fallback. In a plain terminal use a compact table and an emoji/ASCII grid. Never rely on the visual alone: state the key numbers in text too.
 
-Hosts that support MCP Apps (such as Claude on the web and desktop, and ChatGPT) show an interactive rank grid under each `get_keyword_grid` call. If the host already shows that grid, do not draw the heatmap or the map again for that scan. Still state the key numbers in text (Average Position, Local 3-Pack Presence, ranked pins, and whether the scan is complete), and continue with the weak zones, the top performers and the actions. A plain terminal shows no grid, so draw the terminal fallback grid there.
+Some hosts show an interactive rank grid under each `get_keyword_grid` call. If the host already shows that grid, do not draw the heatmap again for that scan. Still state the key numbers in text (Average Position, Local 3-Pack Presence, ranked pins, and whether the scan is complete), and continue with the weak zones, the top performers and the actions. A plain terminal shows no grid, so draw the terminal fallback grid there.
 
 Use these charts:
 
 - History: a line chart of `rank` by date. Put the Y axis in reverse (1 at the top, 21 at the bottom), because lower is better. One line per keyword, max 5.
 - Keyword comparison: a horizontal bar chart of `avgPosition` per keyword.
-- Grid: the N x N heatmap below, and a map when the host can show HTML.
+- Grid: the N x N heatmap below.
 
 Pin colours (use the same everywhere): a gradient from green at rank 1 through yellow and orange to red at rank 10; ranks 11 to 20 and `null` with `hasResults` true use the same red with the label "20+"; `hasResults` false is grey with the label "–". Read each pin's `state`: show a `failed` pin as "!" (the scan of that pin failed), a `no_results` pin as "-" (Google returned nothing there) and a `pending` pin as "..."; none of these is a rank and none counts as 20+.
 
@@ -55,13 +55,6 @@ Pin colours (use the same everywhere): a gradient from green at rank 1 through y
 2. Each cell shows the `rank` number, or "20+" when `rank` is null, filled with the pin colour. Mark the centre cell (row and col equal to (N-1)/2 when N is odd) with a ring or border, because the business sits there.
 3. Add a legend (the colour bands), a north arrow or the words "N at top", the `scanDate`, the keyword, and the scan distance as `distance` with `distanceUnit`.
 4. In an artifact or HTML widget, use a CSS grid with `grid-template-columns: repeat(N, 1fr)`, one square per cell, text centred, colours as above, readable in light and dark mode. Do not use external libraries for the heatmap.
-
-### Draw the map (when the host can render HTML)
-
-1. Build one HTML artifact with Leaflet (a pinned, specific version from cdnjs.cloudflare.com or jsdelivr) and OpenStreetMap tiles (`https://tile.openstreetmap.org/{z}/{x}/{y}.png`, with the attribution "OpenStreetMap contributors").
-2. For each pin, add a `L.circleMarker([lat, lng])` filled with the pin colour and a permanent tooltip with the `rank` (or "20+"). Use the real `lat` and `lng` of every pin. Call `fitBounds` on all pin coordinates. Show the legend and scan date.
-3. External tiles can be blocked by the host. If the map shows grey tiles or the artifact fails to load, say so in one line and fall back to the heatmap above. The heatmap is always the primary grid view, so show it first or alongside.
-4. Put the numbers in the page too (Average Position, Local 3-Pack Presence) so the page works without tiles.
 
 ### Terminal fallback grid
 
@@ -90,7 +83,7 @@ Average Position: 6.4 (lower is better, 21 means not found in the top 20).
 Local 3-Pack Presence: 9 / 25 points (36%). Ranked in the top 20 at 21 of 25 pins.
 Trend: 8 on 2026-10-29, 6 on 2026-11-28 (better by 2; history ranks are rounded).
 
-[heatmap or map]
+[heatmap]
 
 Weak zone: the east edge (4 pins, Position: #14 to 20+). Strongest zone: the centre.
 Top Performers there: Sample Pipe Co (Position: #1, 4.8 stars, 310 reviews) versus your 4.5 stars, 96 reviews.

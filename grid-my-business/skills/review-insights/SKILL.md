@@ -25,7 +25,7 @@ Reads the cached AI analysis of a business's Google reviews and turns it into a 
 6. Draft reply templates. Write one template for the most common pain point and one for a typical positive review. Keep each under 80 words, polite, specific, with a placeholder for the reviewer name, a placeholder for the detail they mentioned and a placeholder for the action taken, such as [what we changed]. Label them clearly as drafts. The server is read-only, so nothing can be posted: the user must copy them into Google or https://app.gridmybusiness.com.
 7. Compare, diagnose, recommend. Decide from the data:
    - Rating below the competitor average: name the top pain point as the first fix and give one concrete action (for example change a process, train staff, post a notice).
-   - Rating above the competitor average but fewer reviews: the gap is volume. Recommend a review request routine: ask happy customers right after the visit, with a short link or QR code.
+   - Rating above the competitor average but fewer reviews: the gap is volume. Recommend a review request routine: ask every customer right after the visit, with a short link or QR code.
    - A strength that competitors lack: recommend using it in the profile description, photos and replies.
    - A pain point that repeats: recommend a public reply to the review, and a fix at the source.
    - Offer a 30-day action plan with 3 to 5 steps, each with an owner role and a measure (for example "average rating from 4.1 to 4.3").
@@ -55,7 +55,7 @@ Always say when the analysis was generated (`generatedAt`) and that rating figur
 > **Draft reply for a slow-service review** (draft only, copy it yourself):
 > "Hi [name], thank you for your feedback about [detail]. We are sorry you waited. We have [what we changed] and would like to make it right. Please ask for the manager on your next visit."
 >
-> Plan: 1) fix the lunch wait, 2) reply to the last 5 slow-service reviews, 3) ask 10 happy customers per week for a review. Goal: about 40 new reviews in 30 days (10 a week x about 4 weeks), so about 350 reviews.
+> Plan: 1) fix the lunch wait, 2) reply to the last 5 slow-service reviews, 3) ask every customer for a review, with a goal of 10 a week. Goal: about 40 new reviews in 30 days (10 a week x about 4 weeks), so about 350 reviews.
 
 ## Suggest next prompts
 
@@ -88,4 +88,5 @@ End every answer with a section titled "Next, you could ask" and 2 to 3 one-line
 - Use place names, business names and directory names only when they appear in a tool result.
 - Say "likely" or "suggests" for a cause. Do not rank causes that no tool measures.
 - Give the date of each number from the tool result (scan date, analysis date, profile `updatedAt`). Do not label data with today's date.
+- Do not suggest buying, filtering or gating reviews; ask every customer, not only happy ones.
 - Reply and outreach drafts never promise a specific fix or state an action as done. Use a placeholder such as [what we changed].

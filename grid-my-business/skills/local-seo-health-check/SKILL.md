@@ -61,7 +61,7 @@ Notes on the rules:
 Prefer a visual when the host can render one: an interactive artifact, inline widget or canvas, or chart tool if available; otherwise a Mermaid or markdown table fallback. In a plain terminal use a compact table and an emoji or ASCII grid. Never rely on the visual alone: state the key numbers in text too.
 
 - Scorecard: one row per area (rating, deciding number, rule).
-- Keyword grid: an N x N heatmap from `pins` (N = `gridSize`), with a map if the host supports it. Colours: rank 1-3 green, 4-10 yellow or amber, 11-20 orange or red, null shown as "20+" in dark red or grey.
+- Keyword grid: an N x N heatmap from `pins` (N = `gridSize`). Colours: rank 1-3 green, 4-10 yellow or amber, 11-20 orange or red, null shown as "20+" in dark red or grey.
 - Performance: a bar chart of current vs previous sums for calls, website clicks and direction requests.
 - Competition: a bar chart of `avgPosition.last30Days` for you and each competitor.
 - Citations: a bar or stacked bar of counts per status.
