@@ -86,15 +86,15 @@ Trend: 8 on 2026-10-29, 6 on 2026-11-28 (better by 2; history ranks are rounded)
 [heatmap]
 
 Weak zone: the east edge (4 pins, Position: #14 to 20+). Strongest zone: the centre.
-Top Performers there: Sample Pipe Co (Position: #1, 4.8 stars, 310 reviews) versus your 4.5 stars, 96 reviews.
+Top Performers there: Sample Drain Co (Position: #1, 4.8 stars, 310 reviews) versus your 4.5 stars, 96 reviews.
 
 Actions
-1. Gap to Sample Pipe Co: 310 - 96 = 214 reviews. Tell me how many reviews a month you expect, and I will work out the months.
+1. Gap to Sample Drain Co: 310 - 96 = 214 reviews. Tell me how many reviews a month you expect, and I will work out the months.
 2. Add a service-area page for the area names in your address.
 3. Re-check this grid after 2 to 4 weeks.
 
 Next, you could ask
-- "Compare Example Plumbing with Sample Pipe Co"
+- "Compare Example Plumbing with Sample Drain Co"
 - "Show how my performance changed this month"
 - "Run a full local SEO health check for Example Plumbing"
 ```

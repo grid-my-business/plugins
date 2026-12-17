@@ -46,7 +46,7 @@ Always say when the analysis was generated (`generatedAt`) and that rating figur
 
 > **Example Cafe review insights (analysis generated 2026-11-20, example values)**
 >
-> Rating 4.2 from 310 reviews. Competitors: Brew House 4.5 (820), Bean Corner 4.0 (150).
+> Rating 4.2 from 310 reviews. Competitors: Harbour Cafe 4.5 (820), Bean Corner 4.0 (150).
 >
 > - Strengths: friendly staff, good coffee.
 > - Pain points: slow service at lunch, small seating area.
@@ -61,7 +61,7 @@ Always say when the analysis was generated (`generatedAt`) and that rating figur
 
 End every answer with a section titled "Next, you could ask" and 2 to 3 one-line prompts that use real names from the result, for example:
 
-- "How does Example Cafe compare with Brew House on rankings and ratings?" (leads to competitor-analysis)
+- "How does Example Cafe compare with Harbour Cafe on rankings and ratings?" (leads to competitor-analysis)
 - "Run a full local SEO health check for Example Cafe" (leads to local-seo-health-check)
 - "Show how Example Cafe performed on Google over the last 3 months" (leads to performance-report)
 

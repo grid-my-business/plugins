@@ -1,5 +1,4 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "grid-my-business",
   "version": "0.1.0",
   "description": "Local SEO for Google Business Profiles: rank grids, keyword history, competitors, reviews, citations and performance from Grid My Business.",

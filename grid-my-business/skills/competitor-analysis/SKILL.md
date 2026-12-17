@@ -59,12 +59,12 @@ Keyword: "plumber near me", scan date 2026-11-28. Average Position and pins come
 
 | Business           | Rating | Reviews | Average Position (scan) | Pins in top 20 | 30-day avg |
 |--------------------|--------|---------|-------------------------|----------------|------------|
-| Sample Pipe Co     | 4.8    | 310     | 2.1                     | 25 of 25       | 2.4        |
+| Sample Drain Co    | 4.8    | 310     | 2.1                     | 25 of 25       | 2.4        |
 | Demo Drain Experts | 4.6    | 180     | 4.9                     | 22 of 25       | 5.2        |
 | Example Plumbing   | 4.5    | 96      | 6.4                     | 21 of 25       | 6.8        |
 | Other Rival Co     | 4.4    | 120     | -                       | -              | 3.9        |
 
-Gaps: 214 fewer reviews than Sample Pipe Co, and 0.3 lower rating.
+Gaps: 214 fewer reviews than Sample Drain Co, and 0.3 lower rating.
 Recent change: Demo Drain Experts changed on 2026-11-20 (see recentChanges).
 Not tracked but winning: Test Plumbing Ltd (average position 3.5). Add it in the app.
 

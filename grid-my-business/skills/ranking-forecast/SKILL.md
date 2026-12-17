@@ -102,9 +102,9 @@ publish photos, add citations).
 | Scenario | Now | 30 d | 60 d | 90 d | Basis |
 | No change | 8 | 8 | 8 | 8 | holds the last rank |
 | Current pace | 8 | 6.3 | 4.6 | 2.9 | first to last point: 12 on 09-08, 8 on 11-17, -1.7 per 30 days |
-| Do the open actions (possible range) | 8 | 2.4 to 6.3 | 2.4 to 4.6 | 2.4 to 2.9 | open actions; gap to Sample Pipe Co |
+| Do the open actions (possible range) | 8 | 2.4 to 6.3 | 2.4 to 4.6 | 2.4 to 2.9 | open actions; gap to Sample Drain Co |
 
-Ceiling: Sample Pipe Co, average position 2.4 on 2026-11-17. Review gap 310 - 96 = 214. Rating gap 4.8 - 4.5 = 0.3.
+Ceiling: Sample Drain Co, average position 2.4 on 2026-11-17. Review gap 310 - 96 = 214. Rating gap 4.8 - 4.5 = 0.3.
 Average position of 3: at -1.7 per 30 days, (8 - 3) / (1.7 / 30) = about 88 days at the current pace.
 Local 3-Pack Presence today: 12 / 49 points; an average of 3 is not the Local 3-Pack at every pin.
 

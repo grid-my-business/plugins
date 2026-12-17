@@ -32,7 +32,7 @@ When no Grid My Business tools exist, tell the user:
 1. Add the Grid My Business connector (MCP server) from the plugin, or enable it in the host's connector list.
 2. On first use the host opens the Grid My Business sign-in and consent page (app.gridmybusiness.com, path `/mcp/authorize`).
 3. Sign in with the same account used in Grid My Business, then choose Allow. The access is read-only.
-4. Come back and repeat the request. Never ask for a password, token or API key in chat.
+4. Come back and repeat the request. Never ask for sign-in details in chat.
 5. If the page says the client is already linked to another account, sign out of Grid My Business in the browser, then retry with the right account.
 
 ## What this plugin can do

@@ -72,7 +72,7 @@ Use only these rules. Write the rule or the sum next to every number you show. S
 
 In a plain terminal use compact markdown tables. When the host can render one, a horizontal bar chart of the untracked terms by impressions helps; never rely on the visual alone.
 
-Layout: 1. The answer in two lines, with no title or heading above them: the best close keyword (Average Position, Local 3-Pack Presence) and the first search term in tool order with status Not tracked (impressions, period). If none exists, use the first Similar term and write "similar to [tracked keyword]". Name only one term. 2. The bucket sum line. 3. Close to the Local 3-Pack table. 4. One line each, skipped when empty: Already winning; Close, scan incomplete; Close, not checked (by list average only); Further out; Not visible; No results in the latest scan. In these one-line lists, give each `keywordId` its full grid as "[size] x [size] at [distance] [unit]", for example "pipe repair" 15.33 (3 x 3 at 1 km), 17.00 (9 x 9 at 1 km). Give each line its scan date: the `lastScannedDate` of its rows, or the oldest to newest date when they differ, for example "Further out (scans 2026-10-02 to 2026-11-25)". 5. Untracked searches table. 6. Next steps (3 to 5). 7. Next prompts.
+Layout: 1. The answer in two lines, with no title or heading above them: the best close keyword (Average Position, Local 3-Pack Presence) and the first search term in tool order with status Not tracked (impressions, period). If none exists, use the first Similar term and write "similar to [tracked keyword]". Name only one term. 2. The bucket sum line. 3. Close to the Local 3-Pack table. 4. One line each, skipped when empty: Already winning; Close, scan incomplete; Close, not checked (by list average only); Further out; Not visible; No results in the latest scan. In these one-line lists, give each `keywordId` its full grid as "[size] x [size] at [distance] [unit]", for example "drain repair" 15.33 (3 x 3 at 1 km), 17.00 (9 x 9 at 1 km). Give each line its scan date: the `lastScannedDate` of its rows, or the oldest to newest date when they differ, for example "Further out (scans 2026-10-02 to 2026-11-25)". 5. Untracked searches table. 6. Next steps (3 to 5). 7. Next prompts.
 
 Worked example (EXAMPLE VALUES, not real data):
 
@@ -89,7 +89,7 @@ Close to the Local 3-Pack (average position above 3 and at most 10, complete sca
 | "drain cleaning" (5 x 5, 3 km)     | 8.36             | 4 / 25 points         | 2026-11-20 |
 
 Already winning: "plumber" (7 x 7 at 5 km), average position 2.30 on 2026-11-28.
-Further out (scans 2026-10-02 to 2026-11-25): "boiler installation" 14.20 (5 x 5 at 3 km), "pipe repair" 17.80 (7 x 7 at 5 km).
+Further out (scans 2026-10-02 to 2026-11-25): "boiler service" 14.20 (5 x 5 at 3 km), "drain repair" 17.80 (7 x 7 at 5 km).
 Not visible: "gas engineer" (5 x 5 at 3 km, 20+ at every pin with results, 2026-11-15).
 No results in the latest scan: "leak detection".
 

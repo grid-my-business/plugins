@@ -23,9 +23,9 @@ It shows what Google Business Profile alone cannot: your rank on a geo-grid of p
 
 ## Sign in
 
-1. Install the plugin. In Claude Code: `claude plugin marketplace add grid-my-business/plugins`, then `claude plugin install grid-my-business@grid-my-business-plugins`. For other assistants, see the [repository README](../README.md).
+1. Add the plugin in your assistant.
 2. Connect the Grid My Business connector. Your host opens the Grid My Business sign-in and consent page in a browser.
-3. Sign in, approve, and return to your assistant. No API key or secret is needed.
+3. Sign in, approve, and return to your assistant. No API key is needed.
 
 ## Example prompts
 
