@@ -25,9 +25,7 @@
           "Show my rank grid for my top keyword and tell me where I am weak",
           "Compare my business with my top competitors"
         ],
-        "brandColor": "#4780E7",
-        "composerIcon": "./assets/icon.svg",
-        "logo": "./assets/icon.svg"
+        "brandColor": "#4780E7"
       }
     }
   }

@@ -7,6 +7,5 @@
   },
   "homepage": "https://gridmybusiness.com",
   "license": "MIT",
-  "keywords": ["local seo", "google business profile", "rank tracking", "geo-grid", "reviews", "citations", "competitors"],
-  "logo": "./assets/icon.svg"
+  "keywords": ["local seo", "google business profile", "rank tracking", "geo-grid", "reviews", "citations", "competitors"]
 }

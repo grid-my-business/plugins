@@ -1,6 +1,6 @@
 # Grid My Business plugins
 
-The official Grid My Business plugin for AI assistants. It connects your Grid My Business account to Claude, Codex, ChatGPT and Grok, and adds 11 ready workflows for local SEO.
+The official Grid My Business plugin for AI assistants. It connects your Grid My Business account to Claude, Codex, ChatGPT and Grok, and adds 12 ready workflows for local SEO.
 
 One plugin lives here: [`grid-my-business`](grid-my-business/README.md). It is read-only: it never posts, replies, edits a profile or starts a scan.
 

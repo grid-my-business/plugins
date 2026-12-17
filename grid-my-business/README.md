@@ -1,6 +1,6 @@
 # Grid My Business plugin
 
-Connect your Grid My Business account to your AI assistant and ask about local SEO in plain words. The plugin adds the Grid My Business MCP server (read-only) and 11 skills that chain several tool calls into one finished answer, with charts, tables and next-step suggestions.
+Connect your Grid My Business account to your AI assistant and ask about local SEO in plain words. The plugin adds the Grid My Business MCP server (read-only) and 12 skills that chain several tool calls into one finished answer, with charts, tables and next-step suggestions.
 
 It shows what Google Business Profile alone cannot: your rank on a geo-grid of pins around the business, competitors per pin, citation status, AI review analysis and period trends.
 
@@ -19,6 +19,7 @@ It shows what Google Business Profile alone cannot: your rank on a geo-grid of p
 | `review-insights`           | Review themes, reply drafts and an action plan.                                                                                                                |
 | `review-goal-calculator`    | Reviews needed to reach a rating or to catch a competitor, with the sums.                                                                                      |
 | `performance-report`        | Calls, clicks, views and search terms, period compare, with the Google data lag explained.                                                                     |
+| `lead-gen-widget-follow-up` | Lead Gen Widget leads and scan results, with outreach drafts.                                                                                                  |
 
 ## Sign in
 

@@ -49,6 +49,7 @@ When no Grid My Business tools exist, tell the user:
 | `review-insights`           | Review themes, pain points, reply drafts                | "What do customers complain about in Acme Plumbing reviews?"               |
 | `review-goal-calculator`    | Reviews needed for a rating or to catch a competitor    | "How many 5-star reviews does Acme Plumbing need to reach 4.8?"            |
 | `performance-report`        | Calls, direction requests, website clicks, search terms | "How did Acme Plumbing perform last month compared with the month before?" |
+| `lead-gen-widget-follow-up` | Leads from the Lead Gen Widget and outreach drafts      | "List new leads from my Lead Gen Widget this week."                        |
 
 The `local-seo-health-check` skill also reads the live Google profile data (hours, categories, attributes) of Google-connected businesses with `get_business_information`.
 
